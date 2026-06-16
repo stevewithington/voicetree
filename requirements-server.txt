@@ -8,7 +8,7 @@ pydantic>=2.0.0
 openai
 google-generativeai
 google-genai>=1.20.0
-langgraph>=0.1.0
+langgraph>=1.0.10rc1
 langchain-core>=0.1.0
 
 # Text Processing
@@ -31,7 +31,7 @@ python-dotenv
 setuptools
 typing-extensions>=4.0.0
 termcolor
-requests>=2.32.5
+requests>=2.33.0
 
 # Google API client
 google~=3.0.0
